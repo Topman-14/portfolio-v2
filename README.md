@@ -1,6 +1,6 @@
 # Portfolio v2
 
-A modern portfolio website built with Next.js 15, featuring a public-facing site and an admin dashboard for content management.
+A modern portfolio website built with Next.js 16, featuring a public-facing site and an admin dashboard for content management.
 
 ## Features
 
